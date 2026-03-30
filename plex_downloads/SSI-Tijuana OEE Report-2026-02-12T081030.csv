@@ -1,0 +1,15 @@
+﻿"Part","Workcenter","Shift","Good Qty","Rejected Qty","Scrap Qty","Production Rate","Operating Hrs","Plan Hrs","DT","Availability","SSI Performance","Quality","SSI OEE","Downtime Reasons ","Downtime Reasons Setup"
+"35498.4 Rev:1
+Empaque y Envio","HM Empaque",,"0","0","0","79","0.000","0.000","0.000","0.000%","0%","0.000%","0%","0.00",
+"43918.3 Rev:1
+Pack And Ship","HM Ensamble de Servicio",,"0","0","0","35","0.000","0.000","0.000","0.000%","0%","0.000%","0%","0.00",
+"43301.3 Rev:2
+Empaque y Envio","HM Ensamble Final 2",,"103","0","2","50","1.650","2.633","0.983","62.658%","127.27%","98.095%","78.23%","0.00","0.98"
+"43304.3 Rev:2
+Empaque y Envio","HM Ensamble Final 2",,"70","0","0","50","1.017","1.017","0.000","100.000%","137.7%","100.000%","100%","0.00",
+"43306.3 Rev:2
+Empaque y Envio","HM Ensamble Final 2",,"280","0","0","50","7.950","7.950","0.000","100.000%","70.44%","100.000%","70.44%","0.00",
+"43304.3 Rev:2
+Terminar Formado Final Tubo","HM Ensamble Frontal 2",,"140","0","0","50","7.617","7.617","0.000","100.000%","36.76%","100.000%","36.76%","0.00",
+"43306.3 Rev:2
+Terminar Formado Final Tubo","HM Ensamble Frontal 2",,"280","0","0","50","13.200","13.750","0.550","96.000%","42.42%","100.000%","40.73%","0.00","0.55"
